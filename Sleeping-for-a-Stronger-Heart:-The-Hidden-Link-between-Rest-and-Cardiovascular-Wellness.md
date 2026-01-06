@@ -4,13 +4,17 @@ by [Charles Martins](https://linktr.ee/charlesomartins)
 
 ## Sleep and The Heart
 
+![Sleep and The Heart](https://github.com/Charles-O-Martins/medical-writing/blob/main/images_1/Your%20Nightly%20Sleep%20Habits%20May%20Boost%20Your%20Risk%20for%E2%80%A6.jpeg?raw=true)
+
 When discussing strategies to maintain optimal cardiovascular health, recommendations typically focus on getting more exercise, cutting back on salt and eating fewer processed foods. Rarely does anyone emphasize adequate sleep. Yet, as researchers continue to uncover the mechanisms behind our bodily functions, it is shown that the hours we spend—or fail to spend—asleep may be one of the strongest predictors of heart health.  
 
 Sleep represents a critical period of physiologic restoration. During this period of routine body maintenance, the blood pressure drops, the autonomic balance shifts towards [parasympathetic dominance](https://salinachiropractic.com/chiropractic-info/services-and-techniques/nutrition/parasympathetic-dominance/) and the neuroendocrine systems recalibrate. But for millions of people, poor sleep habits have quietly become the norm; epidemiologic data suggest that these patterns are associated with adverse cardiovascular outcomes [1, 2, 3].
 
-Getting good sleep is a great way to improve overall health, especially heart health. Here is how sleep is connected to cardiovascular health and what research says about sleeping for a more resilent heart. 
+Getting good sleep is a great way to improve overall health, especially heart health. Here is how sleep is connected to cardiovascular health and what research says about sleeping for a more resilient heart. 
 
 ## The Science of Sleep: What Happens to Your Heart When You Rest?
+
+![Science of sleep](https://github.com/Charles-O-Martins/medical-writing/blob/main/images_1/Natural%20Remedies%20for%20Improving%20Sleep%20Quality.jpeg?raw=true)
 
 Sleep is not a complete shutdown of the human biological system, as some may assume. It is actually an active, highly regulated biologic state that involves coordinated changes across neural, hormonal and cardiovascular systems. While asleep, the human body cycles through two distinct types of sleep:  non-rapid eye movement (NREM) sleep and rapid eye movement (REM) sleep. 
 
@@ -26,6 +30,8 @@ Another important role that sleep plays is in regulating the hypothalamic–pitu
 
 ## What is Good Sleep?
 
+![Good sleep](https://github.com/Charles-O-Martins/medical-writing/blob/main/images_1/The%20Power%20of%20Good%20Sleep__Did%20you%20know%20poor%20sleep%20increases%20your%20risk%20of%20hypertension__Aim%20fo.__%23SimpleHomeRemedies%20%20%23healthysleephabits%20%20%23BloodPressureCare%20%20%23RestAndRecharge%20%20%23HeartWellness%20%20%23sleepbetter%20%20%23naturalremedies?raw=true)
+
 Healthy sleep is not defined solely by duration. It refers to the sleep quality needed to support optimal restoration of the human body processes and allow for the brain to regulate hormones and consolidate memory. For most adults, optimal sleep duration ranges from 7 to 9 hours per night, with normal progression through NREM and REM sleep stages.
 
 Regularity is a critical component of healthy sleep. Consistent bedtimes and wake times help to synchronize circadian rhythms, supporting stable autonomic and metabolic regulation.
@@ -34,11 +40,15 @@ Poor sleep, on the other hand, means insufficient sleep duration, frequent awake
 
 ## The Consequences of Sleep Deprivation on Heart Health
 
+![Sleep deprivation](https://github.com/Charles-O-Martins/medical-writing/blob/main/images_1/download%20(3).jpeg?raw=true)
+
 Accumulating evidence shows the link between poor sleep quality and adverse cardiovascular outcomes. While good, sufficient sleep promotes clearance of metabolic waste from your blood vessels, poor sleep disrupts how blood vessels normally function, causing vasoconstriction and arterial stiffness[8, 11]. Studies have also shown that sleeping less than 6-7 hours per night is associated with a greater risk of carotid atherosclerosis and peripheral artery disease [9, 10].
 
 Sleep insufficiency is also associated with behavioral and psychosocial factors that may amplify cardiovascular risk. Individuals with poor sleep are more likely to engage in unhealthy dietary patterns, exhibit reduced physical activity, and experience mood disturbances, which may further exacerbate cardiometabolic risk [6].
 
 # Sleep Disorders Linked to Cardiovascular Risk
+
+![sleep disorders](https://github.com/Charles-O-Martins/medical-writing/blob/main/images_1/download%20(4).jpeg?raw=true)
 
 Poor sleep contributes to cardiovascular risk and declining heart health, but it would be rather simplistic to think all poor sleep is caused by behaviour or lifestyle. Often, sleep disorders are the cause of poor sleep, and some of these recognized sleep  disorders, which have been tied to disruptions in cardiovascular health, include: 
 
@@ -57,6 +67,8 @@ Sleep disorders such as absent apnea, persistent insomnia, or fragmented sleep c
 People who work night shifts or rotating schedules also experience chronic circadian misalignment, which has been linked to a higher incidence of hypertension, coronary disease, metabolic syndrome, and stroke [13]. Because these disorders may require medical diagnosis and management, awareness and screening are super crucial in cardiovascular risk reduction. 
 
 # Tips on Improving Your Sleep for a Healthier Heart 
+
+![Tips for a better sleep](https://github.com/Charles-O-Martins/medical-writing/blob/main/images_1/Couple%20stretching%20and%20yawning%20in%20bed%20_%20Free%20Photo.jpeg?raw=true)
 
 Improving sleep habits represents a practical and scalable strategy for supporting cardiovascular health. Interventions that enhance sleep regularity and quality are consistently associated with favourable cardiometabolic profiles, including improved blood pressure regulation, metabolic control, and autonomic balance.
 
