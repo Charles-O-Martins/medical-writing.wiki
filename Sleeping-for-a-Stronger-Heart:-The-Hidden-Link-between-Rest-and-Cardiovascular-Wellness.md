@@ -113,19 +113,33 @@ Current evidence suggests that both the quantity and regularity of sleep matter.
 ## References 
 
 1. Wu Y, Li Z, Zhao P, Xu J, Yuan M. Sleep patterns and cardiovascular disease risk in US participants: a comprehensive analysis. Frontiers in Neuroscience. 2025 Jan 9;18. https://doi.org/10.3389/fnins.2024.1447543 
+
 2. Evbayekha EO, Aiwuyo HO, Dilibe A, Nriagu BN, Idowu AB, Eletta RY, et al. Sleep deprivation is associated with increased risk for hypertensive heart disease: a nationwide Population-Based Cohort study. Cureus. 2022 Dec 27; https://doi.org/10.7759/cureus.33005 
+
 3. Kadier K, Qin L, Ainiwaer A, Rehemuding R, Dilixiati D, Du YY, et al. Association of sleep-related disorders with cardiovascular disease among adults in the United States: A cross-sectional study based on national health and nutrition examination survey 2005–2008. Frontiers in Cardiovascular Medicine. 2022 Aug 4;9. https://doi.org/10.3389/fcvm.2022.954238 
+
 4. Gkaliagkousi E, Anyfanti P, Douma S. In the Deep End of Dipping: Nocturnal Blood Pressure Fall and Surrogate Cardiovascular Risk Markers in Individuals With Optimal 24-Hour Blood Pressure. American Journal of Hypertension. 2019 Feb 24;32(7):614–6. https://doi.org/10.1093/ajh/hpz033 
+
 5. Trinder, J., Waloszek, J., Woods, M. J., & Jordan, A. S. (2012). Autonomic activity during human sleep as a function of time and sleep stage. Journal of Sleep Research, 21(3), 247–255. https://pubmed.ncbi.nlm.nih.gov/11903855/ 
+
 6. Hong S, Lee DB, Yoon DW, Yoo SL, Kim J. The effect of sleep disruption on cardiometabolic health. Life. 2025 Jan 7;15(1):60. https://doi.org/10.3390/life15010060 
+
 7. Zuraikat FM, Laferrère B, Cheng B, Scaccia SE, Cui Z, Aggarwal B, et al. Chronic insufficient sleep in women impairs insulin sensitivity independent of adiposity changes: results of a randomized trial. Diabetes Care. 2023 Nov 13;47(1):117–25. https://doi.org/10.2337/dc23-1156 
+
 8. Jaspan VN, Greenberg GS, Parihar S, Park CM, Somers VK, Shapiro MD, et al. The role of sleep in cardiovascular disease. Current Atherosclerosis Reports. 2024 May 25;26(7):249–62. https://doi.org/10.1007/s11883-024-01207-5 
+
 9. Chen M, Ma X, Xue Y, Wang X, Zhao Y, Yan P, et al. Association of sleep duration with incident carotid plaque: A Prospective cohort study. Journal of the American Heart Association. 2025 May 2; https://doi.org/10.1161/jaha.124.039215 
+
 10. Yuan S, Levin MG, Titova OE, Chen J, Sun Y, Program VAMV, et al. Sleep duration, daytime napping, and risk of peripheral artery disease: multinational cohort and Mendelian randomization studies. European Heart Journal Open. 2023 Mar 1;3(2). https://doi.org/10.1093/ehjopen/oead008 
+
 11. Jiao Y, Butoyi C, Zhang Q, Adotey SAAI, Chen M, Shen W, et al. Sleep disorders impact hormonal regulation: unravelling the relationship among sleep disorders, hormones and metabolic diseases. Diabetology & Metabolic Syndrome. 2025 Aug 1;17(1). https://doi.org/10.1186/s13098-025-01871-w 
+
 12. DiCaro MV, Lei K, Yee B, Tak T. The effects of obstructive sleep apnea on the cardiovascular system: A Comprehensive review. Journal of Clinical Medicine. 2024 May 30;13(11):3223. https://doi.org/10.3390/jcm13113223 
+
 13. Lin SC, Yeh WC, Liu ZX, Hsu HF, Chen JY. Night-shift work and its association with metabolic syndrome. Medicine. 2025 Aug 1;104(31):e43598. https://doi.org/10.1097/md.0000000000043598 
+
 14. Chenini S, Rassu AL, Guiraud L, Evangelista E, Barateau L, Lopez R, et al. Blood pressure profile and endothelial function in restless legs syndrome. Scientific Reports. 2019 Nov 4;9(1). https://doi.org/10.1038/s41598-019-52401-4 
+
 15. Qi J, Yang M, Zhang S, He C, Bao X, He B, et al. The association between sleep duration and the risk of hypertension: A systematic review and Meta-analysis of cohort studies. Journal of General Internal Medicine. 2025 Feb 4; https://doi.org/10.1007/s11606-025-09398-6 
 
 
