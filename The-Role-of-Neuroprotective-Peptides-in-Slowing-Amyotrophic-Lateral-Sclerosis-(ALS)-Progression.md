@@ -1,5 +1,7 @@
 # The Role of Neuroprotective Peptides in Slowing Amyotrophic Lateral Sclerosis (ALS) Progression 
 
+![ALS disease](https://github.com/Charles-O-Martins/medical-writing/blob/main/images_2/ALS%20patient.jpg?raw=true)
+
 Amyotrophic lateral sclerosis (ALS), also known as Lou Gehrig’s disease, is a progressive neurodegenerative disorder characterized by selective loss of upper and lower motor neurons in the primary motor cortex, brainstem, and spinal cord. The disease is uniformly fatal, with a median survival of approximately 36 months from symptom onset [1]. Despite decades of research, ALS remains one of the most therapeutically challenging neurodegenerative conditions.
 
 Despite advances in understanding of the various mechanisms through which the disease occurs, current therapies provide only modest survival benefits. Riluzole, a glutamate release inhibitor and the first drug approved for ALS, is associated with a survival extension of approximately two to three months [2]. This limited efficacy underscores the urgent need for novel therapeutic strategies that more effectively target the complex biology of ALS.
@@ -9,6 +11,8 @@ This gap in treatments available for such a chronic disease has intensified inte
 In recent years, preclinical data and early translational studies suggest that peptide-based therapeutics may offer a promising strategy to slow the progression of ALS by simultaneously targeting multiple mechanisms of the disease’s pathogenesis. This article reviews the growing body of evidence surrounding neuroprotective peptides, summarizes key preclinical findings, and examines the challenges that continue to limit their clinical translation.
 
 ## Overview of ALS Pathophysiology 
+
+![Fig 1. ALS pathophysiology](https://github.com/Charles-O-Martins/medical-writing/blob/main/images_2/ALS%20pathophysiology.jpg?raw=true)
 
 ALS is such a challenging disease to understand and treat because of its multifactorial pathophysiology, which is driven by a mix of molecular and cellular processes that collectively impair motor neuron function and survival. A defining neuropathologic feature of ALS is the presence of cytoplasmic protein inclusions within degenerating motor neurons. These inclusions arise from disrupted proteostasis, often involving misfolded or aggregated proteins such as TAR DNA-binding protein 43 (TDP-43), fused in sarcoma (FUS), and superoxide dismutase 1 (SOD1).
 
@@ -26,6 +30,8 @@ The above mechanisms make up ALS' multifactorial nature, which is why therapies 
 
 ## Understanding Neuroprotective Peptides and Their Mechanism of Action
 
+![Figure 2. Neuropeptides and their mechanism](https://github.com/Charles-O-Martins/medical-writing/blob/main/images_2/barriers%20to%20peptides.png?raw=true)
+
 Neuroprotective peptides are short amino acid sequences, often derived from endogenous proteins, that can modulate cell survival signalling pathways, inhibit apoptosis, and enhance cell repair [4]. Like small molecule drugs, peptides offer a therapeutic middle ground, where they can achieve high target specificity with relatively low off-target toxicity, while retaining the ability to cross certain biological barriers when engineered appropriately [5]. 
 
 Much of the knowledge on the mechanism of action of neuropeptides is derived from studies in other neurodegenerative conditions, including Alzheimer’s disease and Parkinson’s disease. ALS-specific data remain comparatively limited, but the overlap in underlying pathogenic mechanisms provides a strong rationale for their investigation. 
@@ -35,6 +41,8 @@ One well-characterized mechanism involves activation of Phosphatidylinositol 3-k
 Several peptides also exert anti-inflammatory effects by modulating microglial activation and reducing the release of pro-inflammatory cytokines, including TNF-α and IL-6. This shifts the microglia toward a neuroprotective phenotype and thus reduces oxidative stress and free radical damage [6, 7]. Additionally, certain peptides enhance neurotrophic signaling, and disrupt misfolded protein assemblies, supporting synaptic maintenance and proteostasis mechanisms [8]. These mechanisms overlap with those underlying ALS progression, making neuroprotective peptides a central focus of research around the disease. 
 
 ## Evidence Supporting Peptide-based Therapy
+
+![Figure 3.  Evidence supporting peptide-based therapy](https://github.com/Charles-O-Martins/medical-writing/blob/main/images_2/elamipretide.jpg?raw=true)
 
 Peptides have been studied across multiple neurodegenerative diseases, where they demonstrate diverse biological activities, from modulating protein aggregation to influencing neuroinflammatory pathways. Although the evidence specific to ALS remains limited, these broader findings from the following studies provide a valuable foundation for examining their therapeutic relevance.
 
@@ -60,7 +68,9 @@ Insulin-like growth factor 1 (IGF-1) has long been studied in ALS, but limited b
 
 Collectively, these findings support the concept that peptide-based therapeutics may slow ALS progression by targeting multiple, interacting disease mechanisms.
 
-## Barriers in Clinical Translation 
+## Barriers in Clinical Translation
+
+![Figure 4. Barriers in Clinicaal Translation](https://github.com/Charles-O-Martins/medical-writing/blob/main/images_2/Schematic-representation-of-insect-neuropeptide-biosynthesis-and-secretion.ppm?raw=true) 
 
 Despite promising evidence, moving peptide therapeutics into clinical practice remains challenging in many ways;
 
