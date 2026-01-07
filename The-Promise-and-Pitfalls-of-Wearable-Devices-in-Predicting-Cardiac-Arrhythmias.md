@@ -1,5 +1,7 @@
 # The Promise and Pitfalls of Wearable Devices in Predicting Cardiac Arrhythmias
 
+![Wearable tech for arrhythmias](https://github.com/Charles-O-Martins/medical-writing/blob/main/images_3/Arrhythmia-wearable-tech-scaled.jpg?raw=true)
+
 Wearing health devices such as smartwatches, sleep rings, and adhesive monitoring patches have become a mainstream health tools, used by clinicians and patients for continuous, noninvasive health monitoring outside the hospital. 
 
 In the aspect of cardiac health, these wearable devices offer new opportunities for early detection of arrhythmias help healthcare professionals obtain richer, timelier, and more personalised data for preventive care. The extended and continuous observation which these devices provide outside of clinic-based electrocardiography allows health professionals to identify transient or asymptomatic rhythm disturbances that would otherwise go undetected. 
@@ -10,6 +12,8 @@ This article will examine how wearable devices detect and predict cardiac arrhyt
 
 ## What are Cardiac Arrhythmias?
 
+![Cardiac arrythmias](https://github.com/Charles-O-Martins/medical-writing/blob/main/images_3/arrhythmia.webp?raw=true)
+
 A cardiac arrhythmia, or simply an arrhythmia, is an abnormal heart rhythm caused by a malfunction in or disturbance to the heart’s electrical impulses. The heart works in a rhythmic pattern to pump blood around the body, and any disturbances to this rhythm can cause the heart to beat too slowly (bradyarrhythmias), too fast (tachyarrhythmias), or irregularly. 
 
 Arrhythmias can range from benign palpitations that are merely bothersome to life-threatening malfunctions. One of such life-threatening conditions is atrial fibrillation (AF). 
@@ -19,6 +23,8 @@ Atrial fibrillation (AF) is among the most clinically significant arrhythmias an
 Some arrhythmias can also be asymptomatic, making their detection by intermittent clinic ECGs challenging. However, continuous monitoring with wearable devices might detect these elusive signs.  Wearable devices target an unmet clinical need: the identification of sporadic rhythm disturbances outside the hospital and during everyday life, where more triggers may occur [1]. 
 
 ## How Do Wearable Devices Detect and Predict Arrhythmias?
+
+![Detecting arrhythmias with wearables](https://github.com/Charles-O-Martins/medical-writing/blob/main/images_3/detecting%20arrhythmias.jpg?raw=true)
 
 Most commercially available wearable devices detect arrhythmias using one of two primary sensor modalities: photoplethysmography (PPG) or electrocardiography (ECG).
 
@@ -32,17 +38,23 @@ While some systems are marketed as predictive, most currently function as early 
 
 ## Successes of Wearable Devices in Cardiac Arrhythmias 
 
+![Successes of wearable devices in cardiac arrhythmias](https://github.com/Charles-O-Martins/medical-writing/blob/main/images_3/noting%20the%20effects%20of%20wearables.png/?raw=true)
+
 Extensive studies have demonstrated that wearable devices, particularly those using PPG technology, can identify pulse irregularities consistent with atrial fibrillation with high-accuracy [3]. ECG-enabled wearables produce tracings that match clinician readings at acceptable levels [1]. 
 
 Systematic reviews and meta-analyses suggest that AI-assisted and ECG-based wearable devices achieve high sensitivity and specificity for AF detection under controlled conditions [7]. However, performance in those settings depends on device type, population, and deployment conditions. Overall, single-lead ECG wearables, such as smartwatches and seizure detectors, perform better for definitive rhythm diagnosis than PPG alone, as the latter can be susceptible to motion and poor perfusion, leading to noisy signals that may generate false positives and an unnecessary trip to the doctor [4]. 
 
 ## Limitations of Wearable Devices in Cardiac Arrhythmias
 
+![Limitations of wearable devices](https://github.com/Charles-O-Martins/medical-writing/blob/main/images_3/advanced%20testing%20with%20wearables.png?raw=true)
+
 It is worth noting that studies validating the use of wearable devices for predicting cardiac emergencies (namely, arrhythmias) may differ in population, as some studies used healthier, younger, or self-selected cohorts, masking diagnostic performance that may decline in older, sicker populations with comorbidities. 
 
 There’s also the issue of intermittent versus continuous recording. Continuous monitoring through adhesive patches or implantables can quickly become costly, but intermittent recording may miss cardiac events. This presents a cost dilemma for patients in need of cardiac monitoring, where more money means better predictive chances. Furthermore, even with reasonable specificity, arrhythmia monitoring through wearable devices in screening populations can come with many false-positive alerts, increasing clinic visits, diagnostic testing, and anxiety [5]. 
 
-## Ethical and Societal Considerations
+## Ethical Considerations
+
+![Data privacy](https://github.com/Charles-O-Martins/medical-writing/blob/main/images_3/data%20privacy%20and%20governance.jpg?raw=true)
 
 ### Privacy and Data Governance
 
