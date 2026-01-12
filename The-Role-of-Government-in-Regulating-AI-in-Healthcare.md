@@ -1,5 +1,7 @@
 # The Role of Government in Regulating AI in Healthcare
 
+![Government regulating AI](https://github.com/Charles-O-Martins/medical-writing/blob/main/Images_4/ai-government-regulation-featured.jpg?raw=true)
+
 Artificial intelligence (AI) is practically inescapable in today’s world. It shapes social media feeds, assists with homework, and for some, increasingly replaces human interaction [8]. But AI’s influence extends far beyond social life. In healthcare, AI systems can now interpret X-rays, predict patient deterioration, handle specific hospital administrative tasks, and support clinical decision-making at levels unimaginable even a decade ago. 
 
 Despite these advances, AI remains far from perfect. Many large language models (LLMs) still 'hallucinate', with one 2025 study in Australia showing that ChatGPT fabricated roughly one in every five academic citations in mental health literature [1]. AI models are also highly susceptible to bias, as they are trained on data sources that often reflect existing disparities in healthcare access and knowledge.
@@ -7,6 +9,8 @@ Despite these advances, AI remains far from perfect. Many large language models 
 In a field as high-stakes as healthcare, the consequences of AI hallucinations, weak oversight, and biased outputs can amplify biases, compromise patient privacy, and quickly turn fatal. As AI tools become more deeply embedded in routine care, governments face an urgent responsibility to ensure that AI remains safe, ethical, transparent, and accessible without widening global disparities in access to life-saving technologies.
 
 ## Overview of Artificial Intelligence in Healthcare 
+
+![AI in healthcare](https://github.com/Charles-O-Martins/medical-writing/blob/main/Images_4/AI-in-Healthcare.jpg?raw=true)
 
 AI isn’t just generative, but encompasses a broad range of technologies, including machine learning (ML), natural language processing (NLP), and robotics. These technologies have found numerous applications in healthcare, particularly in diagnostic testing.
 
@@ -19,6 +23,8 @@ Beyond diagnostics, AI has shown value in administrative and operational tasks. 
 The core appeal of AI is its ability to process massive datasets and detect complex patterns beyond human capability. Yet this same strength introduces risks that make the case for robust, well-designed government regulatory oversight.
 
 ## Ethical Challenges in AI Integration in Healthcare. 
+
+![Ethical Challenges in AI integration](https://github.com/Charles-O-Martins/medical-writing/blob/main/Images_4/Global%20AI%20regulation.jpg?raw=true)
 
 Despite its many incredible uses, AI in healthcare –and even in general–raises significant ethical concerns related to bias, accountability, and data privacy. These concerns can not merely be swept away and must be addressed. 
 
@@ -40,6 +46,8 @@ Healthcare data is extremely sensitive, but AI tools and systems typically requi
 
 ## Current Regulatory Frameworks 
 
+![AI regulation](https://github.com/Charles-O-Martins/medical-writing/blob/main/Images_4/AI-bill.jpg?raw=true)
+
 As with many emerging technologies, regulation is always a little way behind innovation, and laws and government policies need time to catch up to an ever-evolving landscape. Nevertheless, several regions have begun developing frameworks to govern AI use in healthcare.
 
 In the United States, the Food and Drug Administration (FDA) considers AI-powered software as a medical device (SaMD) under the Federal Food, Drug, and Cosmetic Act. As such, the FDA can regulate AI tools if they are intended for use in the diagnosis, cure, treatment, or prevention of disease [7].
@@ -53,6 +61,8 @@ Post-Brexit, the United Kingdom has adopted a more flexible and innovation-frien
 While AI regulation and governance are advancing in more developed countries, many low- and middle-income countries (LMICs), including Nigeria, Kenya, and India, are still developing formal AI health regulations. As a result, healthcare systems may deploy AI tools without adequate oversight, especially imported technologies designed for different populations. This heightens the risk of bias and misdiagnosis.
 
 ## Recommendations for Government Regulation of AI. 
+
+![Recommendations for Government](https://github.com/Charles-O-Martins/medical-writing/blob/main/Images_4/computer-vision-ai-1024x576.jpg?raw=true)
 
 Beyond approving AI tools for use in healthcare, effective AI governance requires several layers of responsibility, including:
 
