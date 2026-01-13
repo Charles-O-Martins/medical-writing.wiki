@@ -1,5 +1,7 @@
 # Informed Consent in Research Studies: A Practical Guide for Researchers
 
+![Informed Consent in Research](https://github.com/Charles-O-Martins/medical-writing/blob/main/image_5/informed%20conset.jpg?raw=true)
+
 Every research study starts a little differently. While some researchers start with a clearly defined methodology, others begin with a question and refine their approach over time. Regardless of where a study starts, every ethical research involving human participants must begin with respect: respect for the rights, dignity and autonomy of the study participants. 
 
 At the center of this respect accorded to patients is informed consent, which ensures that participation in a study is voluntary, well-understood, and free from coercion. Whether it's a clinical trial or a survey from a small community, informed consent remains indispensable to modern, ethical research practice. 
@@ -9,6 +11,8 @@ For many early-career researchers, however, obtaining informed consent can feel 
 This guide breaks down the informed consent process step by step, offering practical guidance to help researchers meet ethical standards while protecting the individuals who make research possible. 
 
 ## What is Informed Consent and Why Does it Matter? 
+
+![Why informed consent matters](https://github.com/Charles-O-Martins/medical-writing/blob/main/image_5/Informed%20Consent%20in%20Healthcare_%20What%20It%20Is%20and%20Why%20It's%20Needed.jpeg?raw=true)
 
 On the surface, informed consent may seem like just obtaining the signature of a willing participant on a form, but it is far more than that. Informed consent is an ongoing, transparent conversation between the researcher—who educates on the risks and benefits of a particular procedure, study, or intervention—and the participant. Through this process, participants learn about the risks, benefits, procedures, and purpose of the study and can make a voluntary, informed decision about participation.
 
