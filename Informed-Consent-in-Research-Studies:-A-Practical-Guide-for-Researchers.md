@@ -12,7 +12,7 @@ This guide breaks down the informed consent process step by step, offering pract
 
 ## What is Informed Consent and Why Does it Matter? 
 
-![Why informed consent matters](https://github.com/Charles-O-Martins/medical-writing/blob/main/image_5/Informed%20Consent%20in%20Healthcare_%20What%20It%20Is%20and%20Why%20It's%20Needed.jpeg?raw=true)
+![Why Informed Consent matters](https://github.com/Charles-O-Martins/medical-writing/blob/main/image_5/Informed%20Consent%20in%20Healthcare_%20What%20It%20Is%20and%20Why%20It's%20Needed.jpeg?raw=true)
 
 On the surface, informed consent may seem like just obtaining the signature of a willing participant on a form, but it is far more than that. Informed consent is an ongoing, transparent conversation between the researcher—who educates on the risks and benefits of a particular procedure, study, or intervention—and the participant. Through this process, participants learn about the risks, benefits, procedures, and purpose of the study and can make a voluntary, informed decision about participation.
 
@@ -27,6 +27,8 @@ At its core, informed consent is built on three ethical principles drawn from th
 These principles guide the concept of informed consent, as it is necessary to protect participants from exploitation, help them understand the purpose and risks of research, and reinforce the general public's trust in research. Ethically and legally, no research study involving human subjects should begin without valid informed consent. 
 
 ## Key Elements of a Valid Consent Process 
+
+![Components of valid consent](https://github.com/Charles-O-Martins/medical-writing/blob/main/image_5/Patient%20Interview%20Tips%20for%20Nursing%20Students.jpeg?raw=true)
 
 The process of obtaining informed consent is not a simplistic or one-off approach; it is an evolving one with several essential components. 
 
@@ -55,6 +57,8 @@ Participants must have the legal and cognitive capacity to provide consent. Alth
 Consent given by a participant must be documented. This can be done through a signed and dated consent form approved by an Institutional Review Board (IRB) or Ethics Committee.  Digital consent (e.g., via online surveys) is increasingly gaining acceptance, as long as it is well documented. When all these elements are met, consent is not just valid but ethically sound. 
 
 ## Steps to Obtain Informed Consent 
+
+![Steps to Obtain informed consent](https://github.com/Charles-O-Martins/medical-writing/blob/main/image_5/Decision-making.png?raw=true)
 
 **Step 1: Prepare Participant Materials** 
 
@@ -86,6 +90,8 @@ Again, informed consent is an ongoing process and never just a signature. Resear
 
 ## Common Challenges and How to Address Them 
 
+![Challenges in consent](https://github.com/Charles-O-Martins/medical-writing/blob/main/image_5/Nurse%20and%20Patient%20stock%20image_%20Image%20of%20chica%2C%20doctor%2C%20beautiful%20-%20346107.jpeg?raw=true)
+
 Researchers often face difficulties in implementing informed consent, despite adhering to steps and having the best intentions. Here are a few common ones and how to manage them.
 
 1. Low Literacy or Language Barriers
@@ -105,6 +111,8 @@ Participants are often willing to share samples or participate in a study, but o
 Online research and telehealth studies require secure, traceable methods for digital consent (e.g., e-signatures, checkboxes with timestamped records). It is important to always comply with your institution’s data protection policies.
 
 ## Best Practice and Regulatory Requirements
+
+![Best Practices](https://github.com/Charles-O-Martins/medical-writing/blob/main/image_5/Medical%20Billing%20Companies%20Delivering%20Precision%2C%20Compliance%2C%20and%20Revenue%20Growth.jpeg?raw=true)
 
 When dealing with study participants, whether prospective or not, it's important to be culturally sensitive. All research staff should receive training on informed consent procedures. 
 
