@@ -66,6 +66,71 @@ The explanation of the study to the participants should not be rushed. Participa
 
 **Step 3: Confirm Understanding**
 
+A simple nod is not enough assurance that a prospective participant understands the study. Understanding should be actively assessed using techniques such as the teach-back method, where participants summarize the study and their rights in their own words. Researchers should encourage questions and answer them honestly, even if doing so discourages participation [2].
+
+**Step 4: Confirm Voluntariness** 
+
+Researchers must remind participants that their participation is optional and that refusal or withdrawal will not affect care, benefits, or relationships with the institution. 
+
+**Step 5: Obtain and document consent**
+
+Once consent is given, participants should sign and date the consent form and receive a copy. If literacy is limited, an impartial witness or translator should confirm that the information was accurately conveyed and understood.
+
+**Step 6: Reconfirm Consent During the Study** 
+
+Again, informed consent is an ongoing process and never just a signature. Researchers should check in with participants periodically,  especially if new information arises that might influence a participant’s willingness to continue.
+
+## Common Challenges and How to Address Them 
+
+Researchers often face difficulties in implementing informed consent, despite adhering to steps and having the best intentions. Here are a few common ones and how to manage them.
+
+1. Low Literacy or Language Barriers
+
+Language barriers are common challenges in research, especially when dealing with multicenter or multinational studies. In this case, use simple explanations, visual aids, or audio recordings to bridge that gap. In the case of a complete language barrier, a translator is very important. 
+
+2. Power Imbalances 
+
+Researchers should be mindful of creating an uneven power dynamic with the prospective participant. Navigating this balance is crucial, as participants may feel pressured to partake in a study, especially if it is in a healthcare or academic setting. 
+
+3. Complex or Lengthy Studies 
+
+Participants are often willing to share samples or participate in a study, but often there is no time to do this. Lengthy or complicated studies are particularly tiring to engage in. It is important to break information into manageable sections and explain thoroughly. Review key points at each study phase and reconfirm consent as needed.
+
+4. Digital and Remote Consent
+
+Online research and telehealth studies require secure, traceable methods for digital consent (e.g., e-signatures, checkboxes with timestamped records). It is important to always comply with your institution’s data protection policies.
+
+## Best Practice and Regulatory Requirements
+
+When dealing with study participants, whether prospective or not, it's important to be culturally sensitive. All research staff should receive training on informed consent procedures. 
+
+Record keeping is another indispensable part of the process, and documented consent must be kept secure and accessible for audits or monitoring visits by the IRB.
+
+Compliance with local and international regulations is also critical for ethical and legal protection when it comes to informed consent. Some widely accepted frameworks that guide informed consent in research include: 
+
+- The **Declaration of Helsinki**, which sets out global ethical principles for medical research involving humans. 
+
+- The **U.S Common Rule (45 CFR 46)**, which defines consent and privacy requirements for federal regulated research.
+
+## Conslusion 
+
+Informed consent is a fundamental principle of ethical research. It reflects a simple but powerful idea: every participant has the right to understand and decide what happens to their body, data, or time.
+
+ Researchers need not treat obtaining consent as a formality. When done well, informed consent benefits everyone: participants feel safe and respected, researchers collect reliable data, and the broader public gains confidence in the integrity of science.
+
+## References 
+
+1. Nagai H, Nakazawa E, Akabayashi A. The creation of the Belmont Report and its effect on ethical principles: a historical study. Bioethics News. 2022 Nov 10;40(2):157–70.
+
+2. Shah P, Thornton I, Kopitnik NL, Hipskind JE. Informed consent. StatPearls - NCBI Bookshelf. 2024. 
+
+3.  Rothwell E, Riches NO, Johnson E, Kaphingst KA, Kehoe K, Jenkins SM. Evaluating visual imagery for participant understanding of research concepts in genomics research. Journal of Community Genetics. 2022 Dec 19;14(1):51–62. 
+
+4. Galmarini E, Marciano L, Schulz PJ. The effectiveness of visual-based interventions on health literacy in health care: a systematic review and meta-analysis. BMC Health Services Research. 2024 Jun 11;24(1). 
+
+5. Brelsford KM, Ruiz E, Beskow L. Developing informed consent materials for non-English-speaking participants: An analysis of four professional firm translations from English to Spanish. Clinical Trials. 2018 Oct 8;15(6):557–66.
+
+
 
 
 
